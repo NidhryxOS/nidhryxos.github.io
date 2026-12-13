@@ -6,16 +6,15 @@
   <meta name="theme-color" content="#050a12">
   <meta name="description" content="Nidhryx OS is an independent Arch Linux-based distribution in development, built around a considered KDE Plasma desktop experience.">
   <title>Nidhryx OS — Born Beyond the Known</title>
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/nidhryx-emblem.svg">
   <link rel="canonical" href="https://nidhyrxos.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nidhryx OS">
   <meta property="og:title" content="Nidhryx OS — Born Beyond the Known">
   <meta property="og:description" content="An independent Arch Linux-based distribution in development, shaped around a considered KDE Plasma desktop experience.">
   <meta property="og:url" content="https://nidhyrxos.github.io/">
-  <meta property="og:image" content="https://nidhyrxos.github.io/assets/desktop-concept.webp">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="preload" as="image" href="assets/nidhryx-emblem.webp">
+    <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="image" href="assets/nidhryx-emblem.svg">
   <link rel="stylesheet" href="styles.css">
   <script defer src="script.js"></script>
 </head>
@@ -25,7 +24,7 @@
   <header class="site-header">
     <div class="nav-wrap">
       <a class="brand" href="#top" aria-label="Nidhryx OS home">
-        <img src="assets/nidhryx-emblem.webp" alt="" width="38" height="38" decoding="async">
+        <img src="assets/nidhryx-emblem.svg" alt="" width="38" height="38" decoding="async">
         <span>NIDHRYX <small>OS</small></span>
       </a>
 
@@ -37,6 +36,7 @@
         <a href="#about">About</a>
         <a href="#desktop">The desktop</a>
         <a href="#foundation">Foundation</a>
+        <a href="#developer">Developer</a>
         <a class="nav-github" href="https://github.com/NidhyrxOS/nidhyrxos.github.io" target="_blank" rel="noreferrer">
           GitHub <span aria-hidden="true">↗</span>
         </a>
@@ -62,7 +62,7 @@
         <div class="art-ring art-ring-one"></div>
         <div class="art-ring art-ring-two"></div>
         <div class="art-glow"></div>
-        <img src="assets/nidhryx-emblem.webp" alt="Nidhryx dragon-serpent emblem" width="900" height="900">
+        <img src="assets/nidhryx-emblem.svg" alt="Nidhryx dragon-serpent emblem" width="900" height="900">
         <span class="art-caption">N / 01&nbsp;&nbsp; — &nbsp;&nbsp;THE EMBLEM</span>
       </div>
       <a class="hero-scroll" href="#about"><span></span> Scroll to explore</a>
@@ -88,8 +88,14 @@
           <p>One visual language across the desktop, settings and lock screen. The interface is a design direction under active development—not a finished release.</p>
         </div>
         <figure class="desktop-frame">
-          <div class="frame-bar"><span class="frame-mark"><img src="assets/nidhryx-emblem.webp" alt="" width="22" height="22"></span><span class="frame-label">NIDHRYX OS / DESKTOP CONCEPT</span><span class="frame-dots"><i></i><i></i><i></i></span></div>
-          <img class="desktop-image" src="assets/desktop-concept.webp" alt="Nidhryx OS desktop concept with a dark blue mountain-and-water wallpaper, emblem, panel and dock" width="1672" height="941" loading="lazy">
+          <div class="frame-bar"><span class="frame-mark"><img src="assets/nidhryx-emblem.svg" alt="" width="22" height="22"></span><span class="frame-label">NIDHRYX OS / DESKTOP CONCEPT</span><span class="frame-dots"><i></i><i></i><i></i></span></div>
+          <div class="desktop-preview" role="img" aria-label="Desktop interface concept with a dark mountain wallpaper, top panel, Nidhryx emblem, quick settings and bottom dock">
+            <div class="preview-topbar"><span class="preview-brand"><img src="assets/nidhryx-emblem.svg" alt=""> NIDHRYX</span><span class="preview-system">◉ &nbsp;⌁ &nbsp;▣ &nbsp; 16:48</span></div>
+            <div class="preview-shortcuts"><span>▣<small>Home</small></span><span>▤<small>Files</small></span><span>◈<small>Discover</small></span></div>
+            <div class="preview-center"><img src="assets/nidhryx-emblem.svg" alt=""><span>NIDHRYX OS</span></div>
+            <div class="preview-quick"><strong>Quick settings</strong><div>◉ &nbsp; Wi-Fi <small>Connected</small></div><div>⌁ &nbsp; Bluetooth <small>On</small></div><div class="preview-slider"></div><div class="preview-slider short"></div></div>
+            <div class="preview-dock"><span>⌘</span><span>▣</span><span>◉</span><span>◈</span><span>▶</span><span>⠿</span></div>
+          </div>
           <figcaption><span>DESKTOP STUDY / 01</span><span>Visual concept · Not a shipped build</span></figcaption>
         </figure>
         <div class="screen-details">
@@ -98,7 +104,15 @@
           <div><span class="detail-number">03</span><h3>One identity</h3><p>The same emblem, type, colour and spacing carried through the session.</p></div>
         </div>
         <figure class="screens-frame">
-          <img src="assets/screens-concept.webp" alt="Nidhryx OS concept board showing the desktop, About settings page and lock screen" width="1672" height="941" loading="lazy">
+          <div class="concept-grid">
+            <div class="about-preview" role="img" aria-label="About settings screen concept">
+              <div class="about-sidebar"><strong>Settings</strong><span>System</span><span>Appearance</span><span>Network</span><span class="selected">About</span></div>
+              <div class="about-content"><span class="about-kicker">SYSTEM / ABOUT</span><img src="assets/nidhryx-emblem.svg" alt=""><h3>Nidhryx OS</h3><p>System information</p><div class="about-row"><span>Version</span><b>In development</b></div><div class="about-row"><span>Base</span><b>Arch Linux</b></div><div class="about-row"><span>Desktop</span><b>KDE Plasma</b></div></div>
+            </div>
+            <div class="lock-preview" role="img" aria-label="Lock screen concept">
+              <div class="lock-atmosphere"></div><img src="assets/nidhryx-emblem.svg" alt=""><strong>16:48</strong><span>Saturday · December 13</span><i class="lock-indicator">⌑</i><small>Swipe up to unlock</small>
+            </div>
+          </div>
           <figcaption><span>INTERFACE STUDY / 02</span><span>Desktop · About · Lock screen</span></figcaption>
         </figure>
       </div>
@@ -130,12 +144,35 @@
         <a class="button button-outline" href="https://github.com/NidhyrxOS/nidhyrxos.github.io" target="_blank" rel="noreferrer">Follow development <span aria-hidden="true">↗</span></a>
       </div>
     </section>
+
+    <section class="developer-section" id="developer">
+      <div class="section-shell section-pad">
+        <div class="section-index">05 <span>—</span> ABOUT THE DEVELOPER</div>
+        <div class="developer-grid">
+          <a class="developer-profile" href="https://github.com/Jackson4Rocks" target="_blank" rel="noreferrer" aria-label="View Leon Sony's GitHub profile">
+            <img class="developer-avatar" src="https://avatars.githubusercontent.com/u/192235822?v=4" alt="Leon Sony" width="144" height="144" loading="lazy">
+            <span class="developer-profile-meta"><strong>Leon Sony</strong><small>@Jackson4Rocks</small></span>
+            <span class="developer-profile-arrow" aria-hidden="true">↗</span>
+          </a>
+          <div class="developer-copy">
+            <p class="developer-kicker">THE PERSON BEHIND NIDHRYX</p>
+            <h2>Built with curiosity.<br><span>Shaped by the details.</span></h2>
+            <p>I'm Leon — a developer working across Linux and Android. I enjoy building open-source software, exploring the system from the desktop down, and making tools that feel at home on the platforms they run on.</p>
+            <p>Nidhryx OS is a personal project to bring that curiosity into a cohesive Linux desktop experience.</p>
+            <div class="developer-links">
+              <a href="https://github.com/Jackson4Rocks" target="_blank" rel="noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/NidhyrxOS" target="_blank" rel="noreferrer">Nidhryx organization <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="section-shell footer-main">
       <a class="brand footer-brand" href="#top">
-        <img src="assets/nidhryx-emblem.webp" alt="" width="34" height="34">
+        <img src="assets/nidhryx-emblem.svg" alt="" width="34" height="34">
         <span>NIDHRYX <small>OS</small></span>
       </a>
       <p>Born Beyond the Known.</p>
