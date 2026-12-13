@@ -21,13 +21,14 @@ The repository includes a GitHub Actions workflow at `.github/workflows/pages.ym
 
 ## Project files
 
-- `index.html` — site structure, metadata and content
-- `styles.css` — responsive layout and visual system
+- `index.html` — page structure, metadata and content
+- `styles.css` — responsive layout and liquid-glass visual system
 - `script.js` — mobile navigation and footer year
-- `assets/nidhryx-emblem.svg` — vector project emblem
+- `assets/nidhryx-emblem.webp` — supplied Nidhryx dragon-serpent emblem
+- `assets/interface-showcase.webp` — supplied desktop, About and lock-screen concept board
 - `.github/workflows/pages.yml` — Pages deployment
 
-The desktop, About and lock-screen visuals are interface studies built with HTML and CSS. They are design concepts, not screenshots of a finished release.
+The emblem is used as the sole Nidhryx brand mark. The interface showcase is a visual design reference, not evidence of a finished or released desktop.
 
 ## Project status
 
