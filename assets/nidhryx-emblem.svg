@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">Nidhryx dragon-serpent emblem</title>
+  <desc id="desc">A stylized midnight-blue dragon-serpent curling around an angular N, with an ice-blue eye.</desc>
+  <defs>
+    <linearGradient id="steel" x1="94" y1="72" x2="418" y2="459" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#10294b"/>
+      <stop offset=".48" stop-color="#315d91"/>
+      <stop offset=".76" stop-color="#0b1d37"/>
+      <stop offset="1" stop-color="#070f20"/>
+    </linearGradient>
+    <linearGradient id="ice" x1="145" y1="170" x2="414" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#b3e4ff"/>
+      <stop offset=".42" stop-color="#6daee3"/>
+      <stop offset="1" stop-color="#31d5f3"/>
+    </linearGradient>
+    <linearGradient id="body" x1="95" y1="98" x2="416" y2="459" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#071326"/>
+      <stop offset=".52" stop-color="#142d4f"/>
+      <stop offset="1" stop-color="#050b16"/>
+    </linearGradient>
+    <filter id="eyeGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M90 183C119 120 183 82 251 88c43 4 79 23 106 55 18 22 33 44 59 55l34 5-24 22 31 19-42 12c-21 23-49 34-77 28-36-8-54-32-69-60-17-31-43-47-76-46-51 2-88 39-91 89-2 36 13 68 43 91l-25 34C70 353 52 258 90 183Z" fill="url(#body)" stroke="#254b79" stroke-width="2"/>
+  <path d="M105 175c38-45 90-63 142-54 41 7 68 29 87 59 13 20 26 35 47 42 13 5 29 6 43 3-22 23-50 31-76 22-33-11-47-37-63-62-18-29-40-42-70-42-42 0-77 25-93 62" fill="none" stroke="url(#ice)" stroke-width="13" stroke-linecap="round"/>
+  <path d="M245 90c-31-22-50-43-62-70 42 8 84 27 122 57l-60 13Z" fill="url(#steel)"/>
+  <path d="M326 111c-6-29-4-49 9-70 30 20 49 51 57 91l-66-21Z" fill="url(#steel)"/>
+  <path d="M384 167l47 24-22 21-34-5" fill="url(#steel)"/>
+  <path d="M369 170l24 8-16 12-16-9Z" fill="#5be5ff" filter="url(#eyeGlow)"/>
+  <path d="M104 335c-7 65 30 111 91 126 68 17 126-15 169-63 26-28 45-55 71-60 23-5 40 10 40 33 0 30-25 56-57 68 50-2 82-35 82-77 0-45-33-72-73-69-43 4-74 43-102 72-36 38-77 53-118 40-37-12-58-39-61-70" fill="none" stroke="url(#steel)" stroke-width="31" stroke-linecap="round"/>
+  <path d="M113 346c6 45 35 75 77 85 50 12 96-9 134-49 30-32 54-64 86-69 22-4 39 7 45 25" fill="none" stroke="url(#ice)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M194 238h34l87 96v-96h34v145h-34l-87-96v96h-34V238Z" fill="url(#steel)" opacity=".88"/>
+  <path d="M194 238h34l87 96v-96h34" fill="none" stroke="#416d9c" stroke-width="2" opacity=".65"/>
+</svg>
