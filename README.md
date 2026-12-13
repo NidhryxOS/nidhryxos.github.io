@@ -1,13 +1,13 @@
 # Nidhryx OS — Website
 
-The official Nidhryx OS project website. A small, dependency-free GitHub Pages site built with plain HTML, CSS and JavaScript.
+The official website for **Nidhryx OS**, an independent Arch Linux-based distribution in development.
 
-**Live site:** https://nidhyrxos.github.io/  
+**Website:** https://nidhyrxos.github.io/  
 **Repository:** https://github.com/NidhyrxOS/nidhyrxos.github.io
 
 ## Preview locally
 
-Open `index.html` directly, or start a local server from the repository root:
+Open `index.html`, or run a local server from the repository root:
 
 ```bash
 python -m http.server 8000
@@ -15,17 +15,20 @@ python -m http.server 8000
 
 Then visit <http://localhost:8000>.
 
-## Publish with GitHub Pages
+## GitHub Pages
 
-The repository includes a GitHub Actions workflow in `.github/workflows/pages.yml`. In GitHub, open **Settings → Pages** and set the build and deployment source to **GitHub Actions**. Pushes to `main` will then publish the static site.
+The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. In **Settings → Pages**, choose **GitHub Actions** as the deployment source. Pushes to `main` trigger deployment.
 
-## Site structure
+## Project files
 
-- `index.html` — page content and metadata
-- `styles.css` — responsive visual system
-- `script.js` — small-screen navigation and footer year
-- `assets/` — Nidhryx emblem and desktop concept images
+- `index.html` — site structure, metadata and content
+- `styles.css` — responsive layout and visual system
+- `script.js` — mobile navigation and footer year
+- `assets/nidhryx-emblem.svg` — vector project emblem
+- `.github/workflows/pages.yml` — Pages deployment
+
+The desktop, About and lock-screen visuals are interface studies built with HTML and CSS. They are design concepts, not screenshots of a finished release.
 
 ## Project status
 
-The site describes Nidhryx OS as a work in progress. The screenshots are visual concepts, not screenshots of a finished or released distribution. There is no public ISO download linked at this stage. Update the project status and imagery as implementation progresses.
+Nidhryx OS is under development. There is no public ISO download yet.
