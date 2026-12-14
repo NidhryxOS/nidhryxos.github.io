@@ -2,7 +2,7 @@
 
 The official website for **Nidhryx OS**, an independent Arch Linux-based distribution in development.
 
-**Website:** https://nidhyrxos.github.io/  
+**Website:** https://nidhryxos.github.io/  
 **Repository:** https://github.com/NidhyrxOS/nidhyrxos.github.io
 
 ## Preview locally
